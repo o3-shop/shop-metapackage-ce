@@ -51,7 +51,7 @@
     "o3-shop/usercentrics": "v1.2.2",
     "o3-shop/wave-theme": "^v1.2.0",
     "paragonie/random_compat": "v2.0.21",
-    "phpmailer/phpmailer": "v6.6.3",
+    "phpmailer/phpmailer": "v7.4.1",
     "psr/cache": "1.0.1 || 2.0.0",
     "psr/container": "1.0.0",
     "psr/log": "1.1.4",
